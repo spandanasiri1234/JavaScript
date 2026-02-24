@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart Quality</title>
+</head>
+<body>
+    <button onclick="
+        console.log(`Cart Quality: ${quality}`);
+        ">show Quality</button>
+    <button onclick="
+       quality ++;
+       console.log(`Cart Quality: ${quality}`);"
+    >Add to Cart</button>
+    <button onclick="
+    quality+= 2;
+       console.log(`Cart Quality: ${quality}`);"
+    >+2</button>
+    <button onclick="
+    quality += 3;
+       console.log(`Cart Quality: ${quality}`);"
+    
+    >+3</button>
+    <button onclick="
+    console.log('Cart was reset.')
+    quality = 0;
+    ">Reset Cart</button>
+    <script>
+        let quality = 0;
+    </script>
+    
+</body>
+</html>

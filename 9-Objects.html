@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objects</title>
+</head>
+<body>
+    <script>
+       const food = {
+          name : "Biryani",
+          price : 200,
+       } 
+       console.log(food);
+       console.log(food.name);
+       console.log(food.price);
+
+       food.name = "Veg Biryani";
+       console.log(food);
+
+       food.newProperty = "Chicken";
+       console.log(food);
+
+       delete food.newProperty;
+       console.log(food);
+    </script>
+</body>
+</html>

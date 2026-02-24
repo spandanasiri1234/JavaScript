@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object in Detail</title>
+</head>
+<body>
+    <script>
+    //   const product = {
+    //     name : "shirt",
+    //     price: 100,
+    //     ['delivery-time']: '20min',
+    //   } 
+    //   console.log(product);
+    //   console.log(product.name);
+    //   console.log(product.color);
+      
+    //   console.log(product['name']);
+
+    //   product['name'] = "Blue shirt";
+    //   console.log(product);
+
+    //   console.log(product['delivery-time']);
+      const product = {
+         name : "shirt",
+         price: 100,
+         rating: {
+            stars: 9.8,
+         },
+         fun (){
+            console.log("function inside objects");
+         }
+      };
+      console.log(product.rating.stars);
+      product.fun();
+
+      console.log(typeof product);
+      console.log(typeof product.fun);
+      console.log(typeof console.log);
+     
+    </script>
+</body>
+</html>
